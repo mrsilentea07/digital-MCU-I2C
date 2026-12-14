@@ -3,3 +3,6 @@ work/
 transcript
 *.vcd
 *.vvp
+sim
+*.out
+*.vcd

@@ -14,7 +14,9 @@ reg [2:0] count;
 
 reg [2:0] state;
 
-always @(posedge clk or negedge reset) begin
+
+always @(posedge clk or negedge reset) 
+begin
     if (!reset) begin
         count <= 3'd0;
         state <= 3'd0;
@@ -26,8 +28,10 @@ always @(posedge clk or negedge reset) begin
     end
 end
 
+
+
 wire [1:0] sel = state[2:1];   
-wire       gap = state[0];     
+wire       gap = ~ state[0];     
 
 
 reg [3:0] cur_char;
